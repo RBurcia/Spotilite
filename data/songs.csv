@@ -1,0 +1,51 @@
+id,title,artist,album,genre,tags,year,bpm
+S001,Blinding Lights,The Weeknd,After Hours,pop,upbeat;retro;driving;synth;night,2019,171
+S002,Save Your Tears,The Weeknd,After Hours,pop,retro;synth;melancholy;danceable,2020,118
+S003,Levitating,Dua Lipa,Future Nostalgia,pop,upbeat;disco;danceable;retro,2020,103
+S004,Don't Start Now,Dua Lipa,Future Nostalgia,pop,disco;danceable;upbeat;breakup,2019,124
+S005,Shake It Off,Taylor Swift,1989,pop,upbeat;happy;catchy;danceable,2014,160
+S006,Anti-Hero,Taylor Swift,Midnights,pop,introspective;synth;catchy;night,2022,97
+S007,bad guy,Billie Eilish,"When We All Fall Asleep, Where Do We Go?",pop,dark;minimal;bass;quirky,2019,135
+S008,As It Was,Harry Styles,Harry's House,pop,upbeat;retro;synth;melancholy,2022,174
+S009,Bohemian Rhapsody,Queen,A Night at the Opera,rock,epic;operatic;classic;dramatic,1975,72
+S010,Don't Stop Me Now,Queen,Jazz,rock,upbeat;happy;classic;piano,1978,156
+S011,Hotel California,Eagles,Hotel California,rock,classic;guitar;mysterious;storytelling,1976,75
+S012,Mr. Brightside,The Killers,Hot Fuss,rock,driving;energetic;anthem;guitar,2004,148
+S013,Seven Nation Army,The White Stripes,Elephant,rock,guitar;riff;driving;anthem,2003,124
+S014,Smells Like Teen Spirit,Nirvana,Nevermind,rock,grunge;energetic;guitar;angsty,1991,117
+S015,Back in Black,AC/DC,Back in Black,rock,classic;guitar;riff;energetic,1980,94
+S016,Sweet Child O' Mine,Guns N' Roses,Appetite for Destruction,rock,classic;guitar;anthem;romantic,1987,125
+S017,HUMBLE.,Kendrick Lamar,DAMN.,hip-hop,bass;confident;minimal;hard-hitting,2017,150
+S018,Alright,Kendrick Lamar,To Pimp a Butterfly,hip-hop,jazzy;uplifting;conscious;anthem,2015,110
+S019,Lose Yourself,Eminem,8 Mile Soundtrack,hip-hop,motivational;intense;driving;storytelling,2002,171
+S020,SICKO MODE,Travis Scott,Astroworld,hip-hop,dark;bass;trap;hard-hitting,2018,155
+S021,God's Plan,Drake,Scorpion,hip-hop,chill;trap;melodic;feel-good,2018,77
+S022,Hotline Bling,Drake,Views,hip-hop,chill;night;melodic;minimal,2015,135
+S023,Juicy,The Notorious B.I.G.,Ready to Die,hip-hop,classic;storytelling;smooth;feel-good,1994,96
+S024,Superstition,Stevie Wonder,Talking Book,funk,funky;groovy;classic;clavinet,1972,100
+S025,Uptown Funk,Mark Ronson feat. Bruno Mars,Uptown Special,funk,funky;upbeat;danceable;retro,2014,115
+S026,Redbone,Childish Gambino,"Awaken, My Love!",r&b,groovy;smooth;retro;night,2016,80
+S027,No Scrubs,TLC,FanMail,r&b,confident;smooth;catchy;90s,1999,93
+S028,Kiss,Prince and The Revolution,Parade,funk,funky;minimal;falsetto;danceable,1986,111
+S029,Respect,Aretha Franklin,I Never Loved a Man the Way I Love You,soul,classic;empowering;horns;soulful,1967,115
+S030,Let's Stay Together,Al Green,Let's Stay Together,soul,romantic;smooth;soulful;classic,1971,102
+S031,Get Lucky,Daft Punk,Random Access Memories,electronic,disco;funky;groovy;danceable,2013,116
+S032,One More Time,Daft Punk,Discovery,electronic,house;euphoric;danceable;vocoder,2000,123
+S033,Strobe,deadmau5,For Lack of a Better Name,electronic,progressive;atmospheric;build-up;instrumental,2009,128
+S034,Midnight City,M83,"Hurry Up, We're Dreaming",electronic,synth;night;euphoric;retro,2011,105
+S035,Titanium,David Guetta feat. Sia,Nothing but the Beat,electronic,anthem;empowering;euphoric;build-up,2011,126
+S036,Teardrop,Massive Attack,Mezzanine,electronic,atmospheric;dark;chill;minimal,1998,77
+S037,So What,Miles Davis,Kind of Blue,jazz,cool;modal;instrumental;smooth,1959,136
+S038,Take Five,The Dave Brubeck Quartet,Time Out,jazz,cool;instrumental;piano;classic,1959,172
+S039,Fly Me to the Moon,Frank Sinatra,It Might as Well Be Swing,jazz,swing;romantic;classic;smooth,1964,120
+S040,Feeling Good,Nina Simone,I Put a Spell on You,jazz,soulful;empowering;dramatic;horns,1965,56
+S041,Jolene,Dolly Parton,Jolene,country,storytelling;acoustic;classic;heartbreak,1973,111
+S042,"Take Me Home, Country Roads",John Denver,"Poems, Prayers & Promises",country,nostalgic;acoustic;roadtrip;singalong,1971,82
+S043,Tennessee Whiskey,Chris Stapleton,Traveller,country,soulful;slow;romantic;bluesy,2015,48
+S044,Fast Car,Tracy Chapman,Tracy Chapman,folk,acoustic;storytelling;driving;melancholy,1988,104
+S045,Ho Hey,The Lumineers,The Lumineers,folk,acoustic;singalong;stomp;uplifting,2012,80
+S046,Despacito,Luis Fonsi feat. Daddy Yankee,Vida,latin,reggaeton;danceable;romantic;summer,2017,89
+S047,Hips Don't Lie,Shakira feat. Wyclef Jean,Oral Fixation Vol. 2,latin,danceable;upbeat;summer;horns,2006,100
+S048,Master of Puppets,Metallica,Master of Puppets,metal,heavy;fast;riff;epic,1986,212
+S049,Paranoid,Black Sabbath,Paranoid,metal,heavy;riff;classic;energetic,1970,163
+S050,Three Little Birds,Bob Marley & The Wailers,Exodus,reggae,chill;uplifting;feel-good;summer,1977,76
