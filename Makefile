@@ -9,6 +9,7 @@
 #     make               build the player (needs Roberto's main.cpp, Player.cpp, SimilarityGraph.cpp)
 #     make run           build and start the player
 #     make test_nicolas  build and run Nicolas's unit tests (works without Roberto's files)
+#     make test_roberto  build and run Roberto's unit tests (SimilarityGraph, Player)
 #     make test          run every test target
 #     make clean         remove build output (.o, .d and executables)
 #
@@ -51,6 +52,7 @@ CPPFLAGS := -I. -MMD -MP
 # ---- Program names -----------------------------------------------------------
 APP      := spotilite
 TEST_BIN := nicolas_tests
+ROBERTO_TEST_BIN := roberto_tests
 
 # ---- Windows vs. Mac/Linux differences ---------------------------------------
 # Windows sets the environment variable OS to "Windows_NT".
@@ -77,10 +79,11 @@ endif
 # Add the .exe ending (empty on Mac/Linux) to the program names.
 APP      := $(APP)$(EXE)
 TEST_BIN := $(TEST_BIN)$(EXE)
+ROBERTO_TEST_BIN := $(ROBERTO_TEST_BIN)$(EXE)
 
 # Everything `make clean` deletes: object files, dependency files and programs.
 # tests/nicolas_tests$(EXE) is what VS Code's Run button builds next to the test file.
-CLEAN_FILES = *.o *.d tests/*.o tests/*.d $(APP) $(TEST_BIN) tests/nicolas_tests$(EXE)
+CLEAN_FILES = *.o *.d tests/*.o tests/*.d $(APP) $(TEST_BIN) $(ROBERTO_TEST_BIN) tests/nicolas_tests$(EXE) tests/roberto_tests$(EXE)
 
 # ---- Source files ------------------------------------------------------------
 # $(VAR:.cpp=.o) means "the same list, with .cpp replaced by .o", e.g.
@@ -103,11 +106,18 @@ APP_OBJS := $(APP_SRCS:.cpp=.o)
 TEST_SRCS := tests/nicolas_tests.cpp
 TEST_OBJS := $(TEST_SRCS:.cpp=.o)
 
+# Roberto's modules and unit tests: Player and SimilarityGraph, which use
+# Nicolas's modules too (but not main.cpp; the test file has its own main()).
+ROBERTO_SRCS := Player.cpp SimilarityGraph.cpp
+ROBERTO_OBJS := $(ROBERTO_SRCS:.cpp=.o)
+ROBERTO_TEST_SRCS := tests/roberto_tests.cpp
+ROBERTO_TEST_OBJS := $(ROBERTO_TEST_SRCS:.cpp=.o)
+
 # ---- Targets -----------------------------------------------------------------
 # .PHONY marks targets that are names of actions, not files. Without it, a
 # file that happened to be called "clean" or "test" would stop the rule from
 # running ("clean is up to date").
-.PHONY: all run test test_nicolas clean
+.PHONY: all run test test_nicolas test_roberto clean
 
 # The first rule in the file is the default: plain `make` means `make all`.
 all: $(APP)
@@ -141,8 +151,15 @@ $(TEST_BIN): $(TEST_OBJS) $(NICOLAS_OBJS)
 test_nicolas: $(TEST_BIN)
 	./$(TEST_BIN)
 
-# Every test target. Roberto can add his own here, e.g. `test: test_nicolas test_roberto`.
-test: test_nicolas
+# Roberto's unit tests: SimilarityGraph and Player.
+$(ROBERTO_TEST_BIN): $(ROBERTO_TEST_OBJS) $(ROBERTO_OBJS) $(NICOLAS_OBJS)
+	$(CXX) $(CXXFLAGS) -o $@ $^
+
+test_roberto: $(ROBERTO_TEST_BIN)
+	./$(ROBERTO_TEST_BIN)
+
+# Every test target.
+test: test_nicolas test_roberto
 
 # Pattern rule: how to turn ANY .cpp into its .o (compile only, -c = no linking).
 # For example, Loader.o is built from Loader.cpp with:
@@ -159,4 +176,4 @@ clean:
 # Including those files here teaches make that editing Song.h means every .o
 # that includes it must be recompiled. The leading - means "don't complain if
 # the .d files don't exist yet" (before the first build).
--include $(APP_OBJS:.o=.d) $(TEST_OBJS:.o=.d)
+-include $(APP_OBJS:.o=.d) $(TEST_OBJS:.o=.d) $(ROBERTO_TEST_OBJS:.o=.d)
